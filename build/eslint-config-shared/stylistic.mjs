@@ -18,6 +18,8 @@ export const stylisticConfigs = [
             // "@stylistic/curly-newline": "error",
             // "@stylistic/dot-location": "error", // Enabled in recommended
             // "@stylistic/eol-last": "error", // Enabled in recommended
+            // "@stylistic/exp-jsx-props-style": "error",
+            // "@stylistic/exp-list-style": "error",
             "@stylistic/function-call-argument-newline": ["error", "consistent"],
             "@stylistic/function-call-spacing": "error",
             "@stylistic/function-paren-newline": ["error", "multiline-arguments"],
@@ -34,16 +36,16 @@ export const stylisticConfigs = [
             // "@stylistic/jsx-equals-spacing": "error", // Enabled in recommended
             // "@stylistic/jsx-first-prop-new-line": "error", // Enabled in recommended
             // "@stylistic/jsx-function-call-newline": "error", // Enabled in recommended
-            // "@stylistic/jsx-indent": "error",
+            // "@stylistic/jsx-indent": "error", // Deprecated
             "@stylistic/jsx-indent-props": ["error", 4], // Enabled in recommended
             // "@stylistic/jsx-max-props-per-line": "error", // Enabled in recommended
             // "@stylistic/jsx-newline": "error",
             "@stylistic/jsx-one-expression-per-line": "off", // Enabled in recommended
             // "@stylistic/jsx-pascal-case": "error",
-            // "@stylistic/jsx-props-no-multi-spaces": "error",
+            // "@stylistic/jsx-props-no-multi-spaces": "error", // Deprecated
             // "@stylistic/jsx-quotes": "error", // Enabled in recommended
             // "@stylistic/jsx-self-closing-comp": "error",
-            // "@stylistic/jsx-sort-props": "error",
+            // "@stylistic/jsx-sort-props": "error", // Deprecated
             // "@stylistic/jsx-tag-spacing": "error", // Enabled in recommended
             // "@stylistic/jsx-wrap-multilines": "error", // Enabled in recommended
             // "@stylistic/key-spacing": "error", // Enabled in recommended
