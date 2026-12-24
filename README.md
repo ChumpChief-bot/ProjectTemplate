@@ -128,7 +128,7 @@ This repo is opinionated about its technology choices.  Specifically:
 * `changesets` for change tracking
 * `react` for DOM rendering
 * ESM modules
-* Node16 module resolution
+* NodeNext module resolution
 * Strict configurations for typescript, linting, and formatting
 * Recent major version requirements for dependencies
 * Trunk-based development (optionally with release branches)

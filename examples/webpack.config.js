@@ -64,7 +64,7 @@ export default {
         extensions: [".ts", ".tsx", ".js"],
         extensionAlias: {
             ".js": [".ts", ".tsx", ".js"],
-            ".mjs": [".mts", ".mtsx", ".mjs"],
+            ".mjs": [".mts", ".mjs"],
         },
         // fallback: { "events": require.resolve("events/") }
     },

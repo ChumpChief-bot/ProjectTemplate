@@ -2,8 +2,12 @@
     "name": "@chumpchief/package1",
     "version": "0.0.0",
     "description": "",
-    "main": "built/index.js",
-    "types": "built/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./built/index.d.ts",
+            "default": "./built/index.js"
+        }
+    },
     "sideEffects": false,
     "scripts": {
         "build": "tsc",
