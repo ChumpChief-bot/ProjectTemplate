@@ -11,11 +11,11 @@
     "license": "Unlicense",
     "type": "module",
     "devDependencies": {
+        "@eslint-react/eslint-plugin": "^5.30.10",
         "@eslint/js": "^10.0.1",
         "@stylistic/eslint-plugin": "^6.1.1",
         "eslint": "^10.17.0",
         "eslint-plugin-perfectionist": "^5.14.0",
-        "eslint-plugin-react": "^7.37.5",
         "typescript-eslint": "^8.77.0"
     }
 }
