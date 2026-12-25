@@ -134,14 +134,17 @@ export const tseslintConfigs = [
             // "@typescript-eslint/no-unsafe-argument": "error", // Enabled in recommended
             // "@typescript-eslint/no-unsafe-assignment": "error", // Enabled in recommended
             // "@typescript-eslint/no-unsafe-call": "error", // Enabled in recommended
+            // "@typescript-eslint/no-unsafe-class-instance-assignment": "error", // Enabled in strict
             // "@typescript-eslint/no-unsafe-declaration-merging": "error", // Enabled in recommended
             // "@typescript-eslint/no-unsafe-enum-assignment": "error", // Enabled in strict
             // "@typescript-eslint/no-unsafe-enum-comparison": "error", // Enabled in recommended
             // "@typescript-eslint/no-unsafe-function-type": "error", // Enabled in recommended
             // "@typescript-eslint/no-unsafe-member-access": "error", // Enabled in recommended
+            "@typescript-eslint/no-unsafe-operand": "error",
             // "@typescript-eslint/no-unsafe-return": "error", // Enabled in recommended
             // "@typescript-eslint/no-unsafe-type-assertion": "error",
             // "@typescript-eslint/no-unsafe-unary-minus": "error", // Enabled in recommended
+            // "@typescript-eslint/no-unused-destructure-type-properties": "error", // Enabled in strict
             // "no-unused-expressions": "off", // Disable for @typescript-eslint/no-unused-expressions
             // "@typescript-eslint/no-unused-expressions": "error", // Enabled in recommended
             "no-unused-private-class-members": "off", // Disable for @typescript-eslint/no-unused-private-class-members

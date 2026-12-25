@@ -4,7 +4,7 @@ export const stylisticConfigs = [
     pluginStylistic.configs.recommended,
     {
         rules: {
-            "@stylistic/array-bracket-newline": "error",
+            // "@stylistic/array-bracket-newline": "error", // Deprecated
             // "@stylistic/array-bracket-spacing": "error", // Enabled in recommended
             // "@stylistic/array-element-newline": "error",
             // "@stylistic/arrow-parens": "error", // Enabled in recommended
@@ -19,10 +19,9 @@ export const stylisticConfigs = [
             // "@stylistic/dot-location": "error", // Enabled in recommended
             // "@stylistic/eol-last": "error", // Enabled in recommended
             // "@stylistic/exp-jsx-props-style": "error",
-            // "@stylistic/exp-list-style": "error",
-            "@stylistic/function-call-argument-newline": ["error", "consistent"],
+            // "@stylistic/function-call-argument-newline": ["error", "consistent"], // Deprecated
             "@stylistic/function-call-spacing": "error",
-            "@stylistic/function-paren-newline": ["error", "multiline-arguments"],
+            // "@stylistic/function-paren-newline": ["error", "multiline-arguments"], // Deprecated
             // "@stylistic/generator-star-spacing": "error", // Enabled in recommended
             // "@stylistic/implicit-arrow-linebreak": "error",
             "@stylistic/indent": ["error", 4], // Enabled in recommended
@@ -36,16 +35,15 @@ export const stylisticConfigs = [
             // "@stylistic/jsx-equals-spacing": "error", // Enabled in recommended
             // "@stylistic/jsx-first-prop-new-line": "error", // Enabled in recommended
             // "@stylistic/jsx-function-call-newline": "error", // Enabled in recommended
-            // "@stylistic/jsx-indent": "error", // Deprecated
             "@stylistic/jsx-indent-props": ["error", 4], // Enabled in recommended
             // "@stylistic/jsx-max-props-per-line": "error", // Enabled in recommended
             // "@stylistic/jsx-newline": "error",
             "@stylistic/jsx-one-expression-per-line": "off", // Enabled in recommended
             // "@stylistic/jsx-pascal-case": "error",
-            // "@stylistic/jsx-props-no-multi-spaces": "error", // Deprecated
             // "@stylistic/jsx-quotes": "error", // Enabled in recommended
             // "@stylistic/jsx-self-closing-comp": "error",
-            // "@stylistic/jsx-sort-props": "error", // Deprecated
+            "@stylistic/jsx-shorthand-boolean": "error",
+            "@stylistic/jsx-shorthand-fragment": "error",
             // "@stylistic/jsx-tag-spacing": "error", // Enabled in recommended
             // "@stylistic/jsx-wrap-multilines": "error", // Enabled in recommended
             // "@stylistic/key-spacing": "error", // Enabled in recommended
@@ -54,6 +52,7 @@ export const stylisticConfigs = [
             "@stylistic/linebreak-style": "error",
             // "@stylistic/lines-around-comment": "error",
             "@stylistic/lines-between-class-members": "off", // Enabled in recommended
+            // "@stylistic/list-style": "error", // Enabled in recommended
             // "@stylistic/max-len": "error",
             "@stylistic/max-statements-per-line": "off", // Enabled in recommended
             "@stylistic/member-delimiter-style": [
@@ -88,7 +87,7 @@ export const stylisticConfigs = [
             // "@stylistic/nonblock-statement-body-position": "error",
             // "@stylistic/object-curly-newline": "error",
             // "@stylistic/object-curly-spacing": "error", // Enabled in recommended
-            "@stylistic/object-property-newline": ["error", { "allowAllPropertiesOnSameLine": true }],
+            // "@stylistic/object-property-newline": ["error", { "allowAllPropertiesOnSameLine": true }], // Deprecated
             // "@stylistic/one-var-declaration-per-line": "error",
             // "@stylistic/operator-linebreak": "error", // Enabled in recommended
             // "@stylistic/padded-blocks": "error", // Enabled in recommended

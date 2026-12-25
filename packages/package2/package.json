@@ -24,11 +24,11 @@
     },
     "devDependencies": {
         "@jest/globals": "^30.5.2",
-        "eslint": "^10.14.0",
+        "eslint": "^10.17.0",
         "eslint-config-shared": "workspace:*",
         "jest": "^30.5.2",
         "tsconfig-shared": "workspace:*",
-        "typescript": "^6.0.3"
+        "typescript": "^7.1.2"
     },
     "repository": {
         "type": "git",

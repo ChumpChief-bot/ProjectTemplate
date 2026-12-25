@@ -30,7 +30,11 @@ export default {
                     {
                         loader: "ts-loader",
                         options: {
-                            projectReferences: true,
+                            // Declarations belong to the tsc build (built/), not the bundle (webpacked/)
+                            compilerOptions: {
+                                declaration: false,
+                                declarationMap: false,
+                            },
                         },
                     },
                 ],
