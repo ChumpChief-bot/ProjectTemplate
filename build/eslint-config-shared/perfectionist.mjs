@@ -14,7 +14,14 @@ export const perfectionistConfigs = [
             // "perfectionist/sort-exports": "error",
             // "perfectionist/sort-heritage-clauses": "error",
             // "perfectionist/sort-import-attributes": "error",
-            // "perfectionist/sort-imports": "error",
+            "perfectionist/sort-imports": [
+                "error",
+                {
+                    "groups": ["builtin", "external", "parent", "sibling"],
+                    "order": "asc",
+                    "type": "natural",
+                },
+            ],
             // "perfectionist/sort-interfaces": "error",
             "perfectionist/sort-intersection-types": "off",
             "perfectionist/sort-jsx-props": "off",

@@ -1,6 +1,5 @@
-import type { FC } from "react";
-
 import { bar1, bar2, foo1, foo2 } from "@chumpchief/package1";
+import type { FC } from "react";
 
 export const AppView: FC = () => (
     <ul>

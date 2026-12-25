@@ -7,7 +7,7 @@ export const stylisticConfigs = [
             // "@stylistic/array-bracket-newline": "error", // Deprecated
             // "@stylistic/array-bracket-spacing": "error", // Enabled in recommended
             // "@stylistic/array-element-newline": "error",
-            // "@stylistic/arrow-parens": "error", // Enabled in recommended
+            "@stylistic/arrow-parens": ["error", "always"], // Enabled in recommended
             // "@stylistic/arrow-spacing": "error", // Enabled in recommended
             // "@stylistic/block-spacing": "error", // Enabled in recommended
             "@stylistic/brace-style": ["error", "1tbs", { "allowSingleLine": true }], // Enabled in recommended

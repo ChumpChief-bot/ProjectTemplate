@@ -111,7 +111,7 @@ export const tseslintConfigs = [
             // "@typescript-eslint/no-namespace": "error", // Enabled in recommended
             // "@typescript-eslint/no-non-null-asserted-nullish-coalescing": "error", // Enabled in strict
             // "@typescript-eslint/no-non-null-asserted-optional-chain": "error", // Enabled in recommended
-            // "@typescript-eslint/no-non-null-assertion": "error", // Enabled in strict
+            "@typescript-eslint/no-non-null-assertion": "off", // Enabled in strict
             // "no-redeclare": "off", // Disable for @typescript-eslint/no-redeclare
             // "@typescript-eslint/no-redeclare": "error",
             // "@typescript-eslint/no-redundant-type-constituents": "error", // Enabled in recommended
@@ -150,7 +150,17 @@ export const tseslintConfigs = [
             "no-unused-private-class-members": "off", // Disable for @typescript-eslint/no-unused-private-class-members
             "@typescript-eslint/no-unused-private-class-members": "error",
             // "no-unused-vars": "off", // Disable for @typescript-eslint/no-unused-vars
-            // "@typescript-eslint/no-unused-vars": "error", // Enabled in recommended
+            "@typescript-eslint/no-unused-vars": [
+                "error",
+                {
+                    "args": "all",
+                    "argsIgnorePattern": "^_",
+                    "caughtErrors": "all",
+                    "caughtErrorsIgnorePattern": "^_",
+                    "destructuredArrayIgnorePattern": "^_",
+                    "ignoreRestSiblings": true,
+                },
+            ], // Enabled in recommended
             // "no-use-before-define": "off", // Disable for @typescript-eslint/no-use-before-define
             // "@typescript-eslint/no-use-before-define": "error",
             // "no-useless-constructor": "off", // Disable for @typescript-eslint/no-useless-constructor
