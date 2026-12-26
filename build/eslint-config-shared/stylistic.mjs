@@ -10,7 +10,7 @@ export const stylisticConfigs = [
             "@stylistic/arrow-parens": ["error", "always"], // Enabled in recommended
             // "@stylistic/arrow-spacing": "error", // Enabled in recommended
             // "@stylistic/block-spacing": "error", // Enabled in recommended
-            "@stylistic/brace-style": ["error", "1tbs", { "allowSingleLine": true }], // Enabled in recommended
+            "@stylistic/brace-style": ["error", "1tbs", { allowSingleLine: true }], // Enabled in recommended
             // "@stylistic/comma-dangle": "error", // Enabled in recommended
             // "@stylistic/comma-spacing": "error", // Enabled in recommended
             // "@stylistic/comma-style": "error", // Enabled in recommended
@@ -31,7 +31,7 @@ export const stylisticConfigs = [
             // "@stylistic/jsx-closing-tag-location": "error", // Enabled in recommended
             // "@stylistic/jsx-curly-brace-presence": "error", // Enabled in recommended
             // "@stylistic/jsx-curly-newline": "error", // Enabled in recommended
-            "@stylistic/jsx-curly-spacing": ["error", { "when": "always" }], // Enabled in recommended
+            "@stylistic/jsx-curly-spacing": ["error", { when: "always" }], // Enabled in recommended
             // "@stylistic/jsx-equals-spacing": "error", // Enabled in recommended
             // "@stylistic/jsx-first-prop-new-line": "error", // Enabled in recommended
             // "@stylistic/jsx-function-call-newline": "error", // Enabled in recommended
@@ -58,15 +58,15 @@ export const stylisticConfigs = [
             "@stylistic/member-delimiter-style": [
                 "error",
                 {
-                    "multiline": {
-                        "delimiter": "semi",
-                        "requireLast": true
+                    multiline: {
+                        delimiter: "semi",
+                        requireLast: true,
                     },
-                    "singleline": {
-                        "delimiter": "semi",
-                        "requireLast": false
+                    singleline: {
+                        delimiter: "semi",
+                        requireLast: false,
                     },
-                    "multilineDetection": "brackets"
+                    multilineDetection: "brackets",
                 },
             ], // Enabled in recommended
             // "@stylistic/multiline-comment-style": "error",
@@ -99,7 +99,7 @@ export const stylisticConfigs = [
             // "@stylistic/semi-spacing": "error", // Enabled in recommended
             "@stylistic/semi-style": "error",
             // "@stylistic/space-before-blocks": "error", // Enabled in recommended
-            "@stylistic/space-before-function-paren": ["error", {"anonymous": "never", "named": "never", "asyncArrow": "always"}], // Enabled in recommended
+            "@stylistic/space-before-function-paren": ["error", { anonymous: "never", named: "never", asyncArrow: "always" }], // Enabled in recommended
             // "@stylistic/space-in-parens": "error", // Enabled in recommended
             // "@stylistic/space-infix-ops": "error", // Enabled in recommended
             // "@stylistic/space-unary-ops": "error", // Enabled in recommended

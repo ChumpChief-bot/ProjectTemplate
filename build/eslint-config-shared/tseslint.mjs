@@ -10,12 +10,12 @@ import tseslint from "typescript-eslint";
 // ruleset and just customize it directly rather than reaching into the config like this.
 const strictTypeCheckedConfig = tseslint.configs.strictTypeChecked;
 const strictTypeCheckedRules = strictTypeCheckedConfig.reduce(
-    (acc, curr) => curr.rules !== undefined ? { ...acc, ...curr.rules } : acc,
+    (acc, curr) => (curr.rules !== undefined ? { ...acc, ...curr.rules } : acc),
     {},
 );
 const stylisticTypeCheckedConfig = tseslint.configs.stylisticTypeChecked;
 const stylisticTypeCheckedRules = stylisticTypeCheckedConfig.reduce(
-    (acc, curr) => curr.rules !== undefined ? { ...acc, ...curr.rules } : acc,
+    (acc, curr) => (curr.rules !== undefined ? { ...acc, ...curr.rules } : acc),
     {},
 );
 
@@ -153,12 +153,12 @@ export const tseslintConfigs = [
             "@typescript-eslint/no-unused-vars": [
                 "error",
                 {
-                    "args": "all",
-                    "argsIgnorePattern": "^_",
-                    "caughtErrors": "all",
-                    "caughtErrorsIgnorePattern": "^_",
-                    "destructuredArrayIgnorePattern": "^_",
-                    "ignoreRestSiblings": true,
+                    args: "all",
+                    argsIgnorePattern: "^_",
+                    caughtErrors: "all",
+                    caughtErrorsIgnorePattern: "^_",
+                    destructuredArrayIgnorePattern: "^_",
+                    ignoreRestSiblings: true,
                 },
             ], // Enabled in recommended
             // "no-use-before-define": "off", // Disable for @typescript-eslint/no-use-before-define
@@ -213,6 +213,6 @@ export const tseslintConfigs = [
             // "@typescript-eslint/unbound-method": "error", // Enabled in recommended
             // "@typescript-eslint/unified-signatures": "error", // Enabled in strict
             // "@typescript-eslint/use-unknown-in-catch-callback-variable": "error", // Enabled in strict
-        }
+        },
     },
 ];

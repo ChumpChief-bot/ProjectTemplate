@@ -17,9 +17,9 @@ export const perfectionistConfigs = [
             "perfectionist/sort-imports": [
                 "error",
                 {
-                    "groups": ["builtin", "external", "parent", "sibling"],
-                    "order": "asc",
-                    "type": "natural",
+                    groups: ["builtin", "external", "parent", "sibling"],
+                    order: "asc",
+                    type: "natural",
                 },
             ],
             // "perfectionist/sort-interfaces": "error",
