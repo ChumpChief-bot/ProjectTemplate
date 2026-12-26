@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Unlicense
+
 import pluginPerfectionist from "eslint-plugin-perfectionist";
 
 export const perfectionistConfigs = [

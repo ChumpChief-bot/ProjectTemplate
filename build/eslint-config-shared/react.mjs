@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Unlicense
+
 import pluginReact from "@eslint-react/eslint-plugin";
 
 export const reactConfigs = [

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Unlicense
+
 export default async ({ github, context }, { releaseNotes }, { tagName }) => {
     console.log("Getting latest release...");
     let isLatest = true;

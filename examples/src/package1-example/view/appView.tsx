@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Unlicense
+
 import { bar1, bar2, foo1, foo2 } from "@chumpchief/package1";
 import type { FC } from "react";
 

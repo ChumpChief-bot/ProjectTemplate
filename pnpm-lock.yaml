@@ -184,6 +184,9 @@ importers:
       '@stylistic/eslint-plugin':
         specifier: ^6.1.1
         version: 6.1.1(eslint@10.17.0(supports-color@8.1.1))
+      '@tony.ganchev/eslint-plugin-header':
+        specifier: ^3.4.4
+        version: 3.4.4(eslint@10.17.0(supports-color@8.1.1))
       eslint:
         specifier: ^10.17.0
         version: 10.17.0(supports-color@8.1.1)
@@ -1128,6 +1131,11 @@ packages:
         optional: true
       oxlint:
         optional: true
+
+  '@tony.ganchev/eslint-plugin-header@3.4.4':
+    resolution: {integrity: sha512-O3PDvjikVWECu078bLdRb2HwjVgR+wa7D0GX8gN1A8axlgEc7tordHOoEYcKRVxGcAw7bxXjwiKGXaY17qXD+Q==}
+    peerDependencies:
+      eslint: '>=7.7.0'
 
   '@tybys/wasm-util@0.10.3':
     resolution: {integrity: sha512-F3fo1MYrRJYL3zER0OUOmkutjr1Vp23m7OsSgp7nq4SP6OqX6C/56XFIPAl5bt3zaBRjmW7SGz3u/6LwFpYcOg==}
@@ -4633,6 +4641,10 @@ snapshots:
       espree: 11.2.0
       picomatch: 4.0.7
     optionalDependencies:
+      eslint: 10.17.0(supports-color@8.1.1)
+
+  '@tony.ganchev/eslint-plugin-header@3.4.4(eslint@10.17.0(supports-color@8.1.1))':
+    dependencies:
       eslint: 10.17.0(supports-color@8.1.1)
 
   '@tybys/wasm-util@0.10.3':

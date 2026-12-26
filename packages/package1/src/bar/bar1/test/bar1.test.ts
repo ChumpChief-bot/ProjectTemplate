@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Unlicense
+
 import { describe, expect, test } from "@jest/globals";
 
 import { bar1 } from "../bar1.js";

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Unlicense
+
 const maxWaitTimeMs = 10 * 60 * 1000; // 10 minutes
 const checkFrequencySeconds = 5;
 export default async ({ github, context }, { prNumber }) => {

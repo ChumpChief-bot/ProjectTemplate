@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Unlicense
+
 export default async ({ context, exec }, dryRun) => {
     if (!context.ref.includes("refs/heads/")) {
         throw new Error("Expected a branch!");

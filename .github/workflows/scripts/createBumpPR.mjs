@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Unlicense
+
 export default async ({ github, context }, { baseBranchName, bumpBranchName, releaseNotes }, dryRun) => {
     // Check if the bump PR already exists
     const { data: existingPullRequests } = await github.rest.pulls.list({

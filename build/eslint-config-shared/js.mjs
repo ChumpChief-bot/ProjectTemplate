@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Unlicense
+
 import js from "@eslint/js";
 
 export const jsConfigs = [

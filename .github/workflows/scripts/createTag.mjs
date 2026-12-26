@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Unlicense
+
 export default async ({ github, context }, { newVersionNumber, releaseNotes }, { mergeCommitSha }) => {
     console.log("Creating a tag...");
     const versionName = `v${ newVersionNumber }`;

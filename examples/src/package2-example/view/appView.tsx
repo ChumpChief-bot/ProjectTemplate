@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Unlicense
+
 import { baz } from "@chumpchief/package2";
 import type { FC } from "react";
 

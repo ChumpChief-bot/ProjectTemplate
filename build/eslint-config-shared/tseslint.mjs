@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Unlicense
+
 import tseslint from "typescript-eslint";
 
 // The typescript-eslint plugin doesn't provide a single, easily includable config.
