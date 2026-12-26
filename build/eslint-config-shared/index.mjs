@@ -6,6 +6,7 @@ import { perfectionistConfigs } from "./perfectionist.mjs";
 import { reactConfigs } from "./react.mjs";
 import { stylisticConfigs } from "./stylistic.mjs";
 import { tseslintConfigs } from "./tseslint.mjs";
+import { ymlConfigs } from "./yml.mjs";
 
 export default [
     ...jsConfigs,
@@ -14,6 +15,7 @@ export default [
     ...headerConfigs,
     ...perfectionistConfigs,
     ...stylisticConfigs,
+    ...ymlConfigs,
     {
         linterOptions: {
             reportUnusedDisableDirectives: "error",

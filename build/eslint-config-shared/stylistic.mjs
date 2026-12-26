@@ -117,4 +117,12 @@ export const stylisticConfigs = [
             // "@stylistic/yield-star-spacing": "error", // Enabled in recommended
         },
     },
+    {
+        files: ["**/*.yml", "**/*.yaml"],
+        rules: {
+            // This rule misreads yaml comments as block comments and demands
+            // a "*/" before them.
+            "@stylistic/spaced-comment": "off",
+        },
+    },
 ];

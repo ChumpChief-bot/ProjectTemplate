@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Unlicense
+
 # Workflow assumes:
 # - Repository variables and secrets:
 #   - vars.CHUMPCHIEF_RELEASE_BOT_APP_ID

@@ -20,6 +20,7 @@
         "@tony.ganchev/eslint-plugin-header": "^3.4.4",
         "eslint": "^10.17.0",
         "eslint-plugin-perfectionist": "^5.14.0",
+        "eslint-plugin-yml": "^3.10.1",
         "typescript-eslint": "^8.77.0"
     }
 }
