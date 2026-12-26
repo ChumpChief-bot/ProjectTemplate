@@ -1,4 +1,4 @@
-module.exports = async ({github, context, core, exec}, dryRun) => {
+export default async ({ context, exec }, dryRun) => {
     if (!context.ref.includes("refs/heads/")) {
         throw new Error("Expected a branch!");
     }
@@ -21,7 +21,7 @@ module.exports = async ({github, context, core, exec}, dryRun) => {
     }
 
     // Check if the bump branch already exists
-    const branchExists = (await exec.exec("git show-ref",  ["--quiet", `refs/heads/${ bumpBranchName }`], { ignoreReturnCode: true })) === 0;
+    const branchExists = (await exec.exec("git show-ref", ["--quiet", `refs/heads/${ bumpBranchName }`], { ignoreReturnCode: true })) === 0;
     // TODO: Maybe don't permit proceeding if the branch exists?  Definitely not in dry-run mode.
     if (branchExists) {
         // Check out the existing bump branch and reset it to the latest head
@@ -42,8 +42,8 @@ module.exports = async ({github, context, core, exec}, dryRun) => {
     // Commmit changes
     console.log("Committing the bump...");
     await exec.exec("git add", ["."]);
-    await exec.exec("git config", ["--global", "user.name", '"chumpchief-release-bot[bot]"']);
-    await exec.exec("git config", ["--global", "user.email", '"166319868+chumpchief-release-bot[bot]@users.noreply.github.com"']);
+    await exec.exec("git config", ["--global", "user.name", "\"chumpchief-release-bot[bot]\""]);
+    await exec.exec("git config", ["--global", "user.email", "\"166319868+chumpchief-release-bot[bot]@users.noreply.github.com\""]);
     await exec.exec("git commit", ["-m", `Version bump on ${ baseBranchName }`]);
 
     let diffOutput = "";

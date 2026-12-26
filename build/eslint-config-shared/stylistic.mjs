@@ -25,7 +25,7 @@ export const stylisticConfigs = [
             // "@stylistic/generator-star-spacing": "error", // Enabled in recommended
             // "@stylistic/implicit-arrow-linebreak": "error",
             "@stylistic/indent": ["error", 4], // Enabled in recommended
-            // "@stylistic/indent-binary-ops": "error", // Enabled in recommended
+            "@stylistic/indent-binary-ops": ["error", 4], // Enabled in recommended
             // "@stylistic/jsx-child-element-spacing": "error",
             // "@stylistic/jsx-closing-bracket-location": "error", // Enabled in recommended
             // "@stylistic/jsx-closing-tag-location": "error", // Enabled in recommended

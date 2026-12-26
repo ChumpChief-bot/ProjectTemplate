@@ -1,11 +1,9 @@
-// import { createRequire } from "node:module";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import HtmlWebpackPlugin from "html-webpack-plugin";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-// const require = createRequire(import.meta.url);
 
 export default {
     devtool: "source-map",
@@ -71,6 +69,6 @@ export default {
             ".js": [".ts", ".tsx", ".js"],
             ".mjs": [".mts", ".mjs"],
         },
-        // fallback: { "events": require.resolve("events/") }
+        // fallback: { "events": import.meta.resolve("events/") }
     },
 };
