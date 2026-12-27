@@ -137,7 +137,19 @@ jobs:
         id: publish_to_npm
         uses: actions/github-script@v9.0.0
         env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_AUTH_TOKEN }}
+          # Configure registry auth for pnpm.  The registry-wide "@" entry
+          # applies the token to all packages regardless of scope, so this
+          # stays generic for reuse in other projects.  Note that pnpm ignores
+          # NODE_AUTH_TOKEN unless a registry is configured in a user-level
+          # .npmrc, and pnpm >= 11.10 is required for _auth.
+          pnpm_config__auth: |
+            {
+              "https://registry.npmjs.org": {
+                "@": {
+                  "authToken": ${{ toJSON(secrets.NPM_AUTH_TOKEN) }}
+                }
+              }
+            }
         with:
           script: |
             const { versionedLatestTag } = ${{ needs.compute_dist_tags.outputs.computedDistTags }}
@@ -155,7 +167,15 @@ jobs:
         id: add_latest_tags
         uses: actions/github-script@v9.0.0
         env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_AUTH_TOKEN }}
+          # Same auth config as the publish step; pnpm dist-tag needs it too.
+          pnpm_config__auth: |
+            {
+              "https://registry.npmjs.org": {
+                "@": {
+                  "authToken": ${{ toJSON(secrets.NPM_AUTH_TOKEN) }}
+                }
+              }
+            }
         with:
           script: |
             const { packagesToPublish } = ${{ needs.compute_dist_tags.outputs.computedDistTags }}
@@ -175,7 +195,7 @@ jobs:
             } else {
                 console.log("Adding latest tags...")
                 for (const newLatestPackage of newLatestPackages) {
-                    await exec.exec("pnpm dist-tag add", [newLatestPackage, "--tag", "latest"]);
+                    await exec.exec("pnpm dist-tag add", [newLatestPackage, "latest"]);
                 }
             }
 
