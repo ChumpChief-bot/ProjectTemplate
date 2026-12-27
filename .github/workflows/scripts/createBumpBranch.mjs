@@ -1,5 +1,7 @@
 // SPDX-License-Identifier: Unlicense
 
+import { readFile } from "node:fs/promises";
+
 export default async ({ context, exec }, dryRun) => {
     if (!context.ref.includes("refs/heads/")) {
         throw new Error("Expected a branch!");
@@ -11,7 +13,7 @@ export default async ({ context, exec }, dryRun) => {
     // (changesets v3: `changeset version` exits 1 when no changesets are pending, but
     // exit 1 is also used for all other failures, so check for changeset files up front
     // instead of trying to interpret the exit code.)
-    const { stdout: changesetFiles } = await exec.getCommandOutput("git", ["ls-files", "--", ".changeset/"]);
+    const { stdout: changesetFiles } = await exec.getExecOutput("git", ["ls-files", "--", ".changeset/"]);
     // (Exclude README.md: `changeset init` in a derived repo tracks
     // .changeset/README.md, which is not a changeset.)
     const hasChangesets = changesetFiles.split("\n").some((line) => {
@@ -44,41 +46,19 @@ export default async ({ context, exec }, dryRun) => {
     // Commmit changes
     console.log("Committing the bump...");
     await exec.exec("git add", ["."]);
-    await exec.exec("git config", ["--global", "user.name", "\"chumpchief-release-bot[bot]\""]);
-    await exec.exec("git config", ["--global", "user.email", "\"166319868+chumpchief-release-bot[bot]@users.noreply.github.com\""]);
+    await exec.exec("git config", ["--global", "user.name", "chumpchief-release-bot[bot]"]);
+    await exec.exec("git config", ["--global", "user.email", "166319868+chumpchief-release-bot[bot]@users.noreply.github.com"]);
     await exec.exec("git commit", ["-m", `Version bump on ${ baseBranchName }`]);
 
-    let diffOutput = "";
-    await exec.exec(
+    const { stdout: diffOutput } = await exec.getExecOutput(
         "git diff-tree",
         ["--no-commit-id", "--name-only", "-r", "HEAD", "--", "./**/package.json"],
-        {
-            listeners: {
-                stdout: (data) => {
-                    diffOutput += data.toString();
-                },
-            },
-        },
     );
     const packageJsonsChanged = diffOutput.trim().split("\n");
     console.log("Changed package JSONS:");
     console.log(packageJsonsChanged);
 
-    const readJsonableFile = async (filePath) => {
-        let fileText = "";
-        await exec.exec(
-            "cat",
-            [filePath],
-            {
-                listeners: {
-                    stdout: (data) => {
-                        fileText += data.toString();
-                    },
-                },
-            },
-        );
-        return JSON.parse(fileText);
-    };
+    const readJsonableFile = async (filePath) => JSON.parse(await readFile(filePath, "utf8"));
     console.log(`Getting version number from ${ packageJsonsChanged[0] }`);
     const newVersionNumber = (await readJsonableFile(packageJsonsChanged[0])).version;
     console.log(`Version number: ${ newVersionNumber }`);

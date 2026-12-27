@@ -84,15 +84,15 @@ jobs:
                 }
                 const latestPackageVersionParsed = latestPackageVersion.match(/^(\d+)\.(\d+)\.(\d+)$/);
                 const latestPackageVersionInfo = {
-                    major: latestPackageVersionParsed[1],
-                    minor: latestPackageVersionParsed[2],
-                    patch: latestPackageVersionParsed[3],
+                    major: Number(latestPackageVersionParsed[1]),
+                    minor: Number(latestPackageVersionParsed[2]),
+                    patch: Number(latestPackageVersionParsed[3]),
                 };
                 const packageToPublishVersionParsed = packageToPublish.version.match(/^(\d+)\.(\d+)\.(\d+)$/);
                 const packageToPublishVersionInfo = {
-                    major: packageToPublishVersionParsed[1],
-                    minor: packageToPublishVersionParsed[2],
-                    patch: packageToPublishVersionParsed[3],
+                    major: Number(packageToPublishVersionParsed[1]),
+                    minor: Number(packageToPublishVersionParsed[2]),
+                    patch: Number(packageToPublishVersionParsed[3]),
                 };
                 if (
                     packageToPublishVersionInfo.major > latestPackageVersionInfo.major
