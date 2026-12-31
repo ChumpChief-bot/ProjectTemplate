@@ -39,7 +39,10 @@ After establishing a new repository using this template, take the following addi
 * Ensure ChumpChief Release Bot is installed, and add these variables/secrets:
     * `vars.CHUMPCHIEF_RELEASE_BOT_APP_ID`
     * `secrets.CHUMPCHIEF_RELEASE_BOT_APP_PRIVATE_KEY`
-    * `secrets.NPM_AUTH_TOKEN`
+* Configure npm trusted publishing (OIDC) for each published package on npmjs.com:
+    * For each package, add a trusted publisher pointing at this repo's
+      `publish-npm.yml` workflow (owner, repository, and workflow filename).
+    * See: https://docs.npmjs.com/trusted-publishers
 
 ## Repo structure
 
